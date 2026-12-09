@@ -21,7 +21,7 @@ export const getMoviePlayers = (id: string | number, startAt?: number): PlayersP
     },
     {
       title: "SERVER 02",
-      source: `https://vidsrc.sbs/embed/movie/${id}?autoplay=1`,
+      source: `https://vidsrc.sh/embed/movie/${id}?autoplay=1`,
       recommended: true,
       fast: true,
       ads: true,
@@ -89,7 +89,7 @@ export const getTvShowPlayers = (
     },
     {
       title: "SERVER 02",
-      source: `https://vidsrc.sbs/embed/tv/${id}/${season}/${episode}?autoplay=1`,
+      source: `https://vidsrc.sh/embed/tv/${id}/${season}/${episode}?autoplay=1`,
       recommended: true,
       fast: true,
       ads: true,
